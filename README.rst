@@ -7,6 +7,12 @@
     :target: https://ait-core.readthedocs.io/en/latest/?badge=latest
     :alt: Documentation Status
 
+**Project status: no longer maintained.** This repository is archived and
+AIT-Core is no longer actively maintained. No further releases, bug fixes, or
+security patches are planned. Before any new use, review the open
+`issues <https://github.com/NASA-AMMOS/AIT-Core/issues>`__ and `security advisories
+<https://github.com/NASA-AMMOS/AIT-Core/security/advisories>`__ and assess them against your deployment.
+
 The AMMOS Instrument Toolkit (Formerly the Bespoke Links to Instruments
 for Surface and Space (BLISS)) is a Python-based software suite
 developed to handle Ground Data System (GDS), Electronic Ground Support
